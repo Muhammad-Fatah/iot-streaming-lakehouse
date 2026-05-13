@@ -1,0 +1,4 @@
+kafka-python==2.0.2
+deltalake==0.15.0
+duckdb==0.10.0
+pandas==2.2.0
